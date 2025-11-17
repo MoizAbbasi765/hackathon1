@@ -1,0 +1,134 @@
+/* Basic Reset and Variables */
+:root {
+    --primary-blue: #0A66FF; /* Darker blue used for the blue bar and text */
+    --light-blue: #D7E7FF; /* Lighter blue/background color for icons (optional, using white as in image) */
+    --text-color: #060606; /* Light text color for the dark background */
+    --background-color: #00ffff; /* Dark background color */
+    --card-bg: #D7E7FF; /* White background for the icon boxes */
+    --icon-color: var(--primary-blue);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Main Container */
+.steps-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* Top Blue Bar (Implied CTA) */
+.blue-cta {
+    width: 150px;
+    height: 40px;
+    background-color: var(--primary-blue);
+    margin: 0 auto 50px; /* Center it and add space below */
+    border-radius: 5px;
+}
+
+/* Main Heading */
+.main-heading {
+    font-size: 32px;
+    font-weight: 500;
+    margin-bottom: 60px;
+    color: var(--text-color); /* Keep it light */
+}
+
+/* Grid Layout for Steps */
+.steps-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Space between the cards */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+/* Individual Step Card */
+.step-card {
+    width: 100%; /* Default to full width on mobile */
+    max-width: 300px; /* Limit max width on larger screens */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Icon Box Styling */
+.icon-box {
+    position: relative;
+    width: 120px; /* Size of the box */
+    height: 120px;
+    background-color: var(--card-bg); /* White background */
+    border-radius: 10px; /* Rounded corners */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    /* Optional: Subtle box shadow */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+}
+
+/* Main Icon inside the box */
+.step-icon {
+    font-size: 45px;
+    color: var(--icon-color);
+}
+
+/* Specific styling for the first icon to match the checkmark overlay */
+.step-card:first-child .icon-box {
+    /* Position the map marker slightly to the side if needed, or adjust font size */
+    position: relative;
+}
+
+/* Overlay Checkmark for the first step */
+.icon-overlay {
+    position: absolute;
+    bottom: 5px; /* Adjust vertical position */
+    right: 5px; /* Adjust horizontal position */
+    font-size: 20px;
+    color: var(--card-bg); /* White checkmark */
+    background-color: var(--icon-color); /* Blue circle */
+    border-radius: 50%;
+    padding: 3px;
+    border: 2px solid var(--card-bg); /* White border to separate from box */
+    /* Only apply to the first card */
+    display: none; 
+}
+.step-card:first-child .icon-overlay {
+    display: block; /* Show only on the first card */
+}
+
+/* Step Text Styling */
+.step-text {
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--text-color);
+}
+
+/* Media Query for larger screens (e.g., tablet and desktop) */
+@media (min-width: 768px) {
+    .steps-grid {
+        /* No change needed for desktop flex layout */
+    }
+    .step-card {
+        width: 30%; /* Take up about a third of the space */
+    }
+}
+
+/* Optional: Adjust for the specific look of the first icon (map marker with check) */
+.step-card:first-child .step-icon {
+    font-size: 40px; /* Make the marker a bit smaller */
+    position: relative; /* Allows overlay to position relative to the icon box */
+    left: -5px; /* Shift the marker slightly left to make room for the checkmark */
+}

@@ -1,0 +1,295 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding-left:150px ;
+    padding-right:150px ;
+}
+
+.navbar {
+    width: 100%;
+    height: 65px;
+    border: 2px solid #0fa958;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 40px;
+    margin-right: 8px;
+}
+
+.logo span {
+    font-weight: bold;
+    color: #0fa958;
+}
+
+.menu a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+}
+
+.auth a {
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 15px;
+}
+
+.signin {
+    color: #333;
+}
+
+.signup {
+    background: #007bff;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 6px;
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: center; /* optional */
+    gap: 100px; /* images ke beech space */
+    
+}
+
+.heroimg img {
+    width: 680px;
+    padding: 150px;
+    padding-top: 150px;
+}
+
+.img2 img {
+    width: 700px;
+    padding-right: 40px;
+    padding-top:140px ;
+}
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+    
+}
+
+body{
+    background: #f5f7fb;
+}
+
+/* MAIN LAYOUT */
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 40px 60px;
+}
+
+/* LEFT SIDE */
+.left{
+    width: 50%;
+}
+
+.left h1{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 700;
+}
+
+.left h1 span{
+    color: #0077ff;
+}
+
+.left p{
+    margin: 15px 0 25px;
+    color: #444;
+}
+
+
+
+/* RIGHT SEARCH BOX */
+.right{
+    width: 45%;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.search-box{
+    width: 90%;
+    background: white;
+    padding: 25px 30px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.input-item{
+    display: flex;
+    gap: 10px;
+}
+
+.icon{
+    font-size: 20px;
+}
+
+label{
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input{
+    border: none;
+    outline: none;
+    font-size: 14px;
+    color: gray;
+}
+
+.divider{
+    width: 1px;
+    height: 40px;
+    background: #ddd;
+}
+
+.search-btn{
+    background: #0077ff;
+    border: none;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.search-btn:hover{
+    background: #005fcc;
+}
+
+.How {
+    text-align: center;
+    
+}
+
+.it {
+    text-align: center;
+    color: #0077ff;
+}
+
+
+.audi {
+    width: 4px;
+
+
+}
+
+.far {
+    padding: 500;
+}
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+}
+
+.section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.tag {
+    display: inline-block;
+    background: #e7efff;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    color: #3a6cff;
+    margin-bottom: 10px;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #fff;
+    width: 250px;
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: left;
+}
+
+.card img {
+    width: 100%;
+    height: 130px;
+    border-radius: 10px;
+    background: #ddd;
+}
+
+.car-name {
+    font-size: 20px;
+    margin: 10px 0 5px;
+}
+
+.rating {
+    font-size: 14px;
+    color: #555;
+}
+
+.details {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.details li {
+    margin-bottom: 4px;
+}
+
+.price {
+    font-weight: bold;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: #1e63ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #0048db;
+}
